@@ -100,7 +100,7 @@ The CinC-calibrated threshold meets the 90% sensitivity target with about 3.9 ti
 |---|---|---|
 | Tateno & Glass (2001), RR detector, MIT-BIH AF | Sens ≈ 94%, spec ≈ 97% | RR rule 90.7% / 87.6% (10 s windows, many irregular non-AF rhythms) |
 | Hannun et al. (2019), deep CNN, single-lead ambulatory ECG | AUROC ≈ 0.97, F1 0.837 | Ensemble AUROC 0.984, F1 0.867 (internal) |
-| Strodthoff et al. (2021), PTB-XL rhythm benchmark, 12 leads | Macro AUROC ≈ 0.95 | 0.984 on lead I, AF only (an easier binary task) |
+| Strodthoff et al. (2021), PTB-XL rhythm benchmark, 12 leads | Macro AUROC ≈ 0.957 | 0.984 on lead I, AF only (an easier binary task) |
 | Clifford et al. (2017), CinC 2017 Challenge | Top entries ≈ 0.83 mean F1, trained on CinC | Ensemble AF F1 0.805 with no CinC training |
 | Smartwatch alert studies: Perez et al. (2019), Apple Heart Study; Lubitz et al. (2022), Fitbit Heart Study | PPV 0.84 (Apple), 0.98 (Fitbit) | Per-recording PPV 12–38% at 1% prevalence, 29–66% at 3% |
 
