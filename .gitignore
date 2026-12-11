@@ -1,0 +1,7 @@
+# Raw data and caches (~3.8 GB) are downloaded by the notebook from PhysioNet
+data/
+# Local backups and environment
+*_backup_*.ipynb
+.venv/
+__pycache__/
+.ipynb_checkpoints/

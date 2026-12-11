@@ -1,0 +1,190 @@
+{
+  "ptbxl": {
+    "n_records": 21799,
+    "n_patients": 18869,
+    "expected_records": 21799,
+    "expected_patients": 18869,
+    "duplicate_ecg_id": 0,
+    "missing_header_files": 0,
+    "age_missing": 0,
+    "age_coded_300_(over_89)": 293,
+    "age_under_18": 133,
+    "sex_counts": {
+      "0": 11354,
+      "1": 10445
+    },
+    "sex0_share_pct": 52.1,
+    "af_records": 1514,
+    "af_prevalence_pct": 6.95,
+    "flutter_records": 73,
+    "flutter_without_af": 56,
+    "af_by_fold": {
+      "1": {
+        "n": 2175,
+        "af": 151
+      },
+      "2": {
+        "n": 2181,
+        "af": 151
+      },
+      "3": {
+        "n": 2192,
+        "af": 151
+      },
+      "4": {
+        "n": 2174,
+        "af": 151
+      },
+      "5": {
+        "n": 2174,
+        "af": 152
+      },
+      "6": {
+        "n": 2173,
+        "af": 151
+      },
+      "7": {
+        "n": 2176,
+        "af": 152
+      },
+      "8": {
+        "n": 2173,
+        "af": 152
+      },
+      "9": {
+        "n": 2183,
+        "af": 151
+      },
+      "10": {
+        "n": 2198,
+        "af": 152
+      }
+    },
+    "patients_in_multiple_splits": 0,
+    "quality_annotations": {
+      "static_noise": {
+        "pct_all": 14.95,
+        "pct_af": 17.44
+      },
+      "burst_noise": {
+        "pct_all": 2.81,
+        "pct_af": 8.12
+      },
+      "baseline_drift": {
+        "pct_all": 7.33,
+        "pct_af": 6.08
+      },
+      "electrodes_problems": {
+        "pct_all": 0.14,
+        "pct_af": 0.07
+      },
+      "extra_beats": {
+        "pct_all": 8.94,
+        "pct_af": 16.97
+      },
+      "pacemaker": {
+        "pct_all": 1.33,
+        "pct_af": 0.2
+      }
+    },
+    "validated_by_human_pct": 73.7,
+    "signal_sample_size": 2000,
+    "signal": {
+      "fs_values": [
+        500.0
+      ],
+      "length_values": [
+        5000
+      ],
+      "lead_I_missing": 0,
+      "records_with_nan": 0,
+      "flatline_lead_I": 0,
+      "clipped_lead_I": 0,
+      "lead_I_amplitude_range_mv_median": 1.096
+    }
+  },
+  "cinc2017": {
+    "reference_file": "REFERENCE-v3.csv",
+    "n_records": 8528,
+    "expected_records": 8528,
+    "label_counts": {
+      "N": 5076,
+      "O": 2415,
+      "A": 758,
+      "~": 279
+    },
+    "af_prevalence_pct": 8.89,
+    "labels_without_record": 0,
+    "duplicate_records": 0,
+    "signal_sample_size": 2000,
+    "signal": {
+      "fs_values": [
+        300.0
+      ],
+      "duration_s_min_median_max": [
+        9.1,
+        30.0,
+        60.6
+      ],
+      "records_with_nan": 0,
+      "flatline": 0,
+      "clipped": 0,
+      "clipped_by_label": {
+        "A": 0,
+        "N": 0,
+        "O": 0,
+        "~": 0
+      }
+    }
+  },
+  "verdicts": [
+    [
+      "PASS",
+      "PTB-XL records 21,799 (documented 21,799)"
+    ],
+    [
+      "PASS",
+      "PTB-XL patients 18,869 (documented 18,869)"
+    ],
+    [
+      "PASS",
+      "PTB-XL records missing .hea or .dat: 0"
+    ],
+    [
+      "PASS",
+      "PTB-XL duplicate ecg_id: 0"
+    ],
+    [
+      "PASS",
+      "Patients shared across train/val/test: 0"
+    ],
+    [
+      "PASS",
+      "PTB-XL sampling rate(s): [500.0]"
+    ],
+    [
+      "PASS",
+      "Lead I missing: 0"
+    ],
+    [
+      "PASS",
+      "PTB-XL sampled records with missing samples: 0"
+    ],
+    [
+      "PASS",
+      "sex==0 share 52.1% (documented 52% male, so 0 = male)"
+    ],
+    [
+      "PASS",
+      "CinC records 8,528 (documented 8,528)"
+    ],
+    [
+      "PASS",
+      "CinC labels without a record: 0"
+    ],
+    [
+      "PASS",
+      "CinC sampling rate(s): [300.0]"
+    ]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "target_fs": 300,
+  "window_s": 10.0,
+  "band": [
+    0.5,
+    40.0
+  ],
+  "lead": "I",
+  "min_age": 18,
+  "target_sensitivity": 0.9,
+  "window_aggregation": "mean",
+  "n_boot": 1000,
+  "seed": 42,
+  "agg_rules": [
+    "mean",
+    "top2",
+    "max",
+    "share50"
+  ],
+  "cinc_tune_frac": 0.2,
+  "n_splits": 100,
+  "run_cnn": true,
+  "reuse_cnn": true,
+  "cnn_epochs": 25,
+  "quick": false
+}
