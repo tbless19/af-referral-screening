@@ -5,11 +5,11 @@
 | Deliverable | Location |
 |---|---|
 | Repository | <https://github.com/tbless19/af-referral-screening> |
-| [Watch the presentation video] | (https://docs.google.com/videos/d/1farcUPRUoRiJdGT1iuTxrYyUY-TfyKAz83TUIw2vNnU/play) |
 | Code (one notebook, runs end to end) | [`AF_Screening_Full.ipynb`](AF_Screening_Full.ipynb) |
 | Results tables (all numbers below) | [`results_notebook/SUMMARY.md`](results_notebook/SUMMARY.md) and CSV files in [`results_notebook/`](results_notebook/) |
 | Figures | [`results_notebook/figures/`](results_notebook/figures/) |
 | Presentation slides | [`presentation/AF_Screening_Final.pptx`](presentation/AF_Screening_Final.pptx) and [`PDF`](presentation/AF_Screening_Final.pdf) |
+| Watch the presentation video | [`here`](https://docs.google.com/videos/d/1farcUPRUoRiJdGT1iuTxrYyUY-TfyKAz83TUIw2vNnU/play) |
 | Datasets | Public on PhysioNet; downloaded by the notebook (see [Data](#3-data)) |
 
 | Datasets | Public on PhysioNet; downloaded by the notebook (see [Data](#data)) |
