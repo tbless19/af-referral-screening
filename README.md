@@ -11,8 +11,6 @@
 | Presentation slides | [`presentation/AF_Screening_Final.pptx`](presentation/AF_Screening_Final.pptx), [`PDF`](presentation/AF_Screening_Final.pdf) and [`Presentation video`](https://docs.google.com/videos/d/1farcUPRUoRiJdGT1iuTxrYyUY-TfyKAz83TUIw2vNnU/play) |
 | Datasets | Public on PhysioNet; downloaded by the notebook (see [Data](#3-data)) |
 
-| Datasets | Public on PhysioNet; downloaded by the notebook (see [Data](#data)) |
-
 ---
 
 ## 1. Overview
